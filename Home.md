@@ -1,5 +1,3 @@
-Peacock Gemmell SocketLibrary.py is a simple socket library that in combination with Server.py and Client.py allows a user to send and receive files remotely to the location where Server.py or Client.py is running. Files are Non Encrypted. 
-
 CODE EXECUTION:
 ---------------
 
