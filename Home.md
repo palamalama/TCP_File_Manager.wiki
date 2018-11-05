@@ -12,7 +12,9 @@ Port addresses bellow 1024 can be accessed under sudo privileges
 
 example:
 	python3 Server.py 3000
+
 	python3 Server.py 
+
 	sudo python3 Server.py 100
 
 Client execution:
