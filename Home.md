@@ -11,6 +11,7 @@ If no port is specified, 4000 is assumed as default
 Port addresses bellow 1024 can be accessed under sudo privileges
 
 example:
+
 	python3 Server.py 3000
 
 	python3 Server.py 
@@ -35,8 +36,11 @@ Client execution:
 <parameter> file names required for put and get commands (ex: ReadMe.txt)
 
 example:
+
 	python3 Client.py "" 3000 list
+
 	python3 Client.py localHost 4000 get ReadMe.txt -f
+
 	python3 Client.py 35.176.127.63 4000 put RandomFile.blend 
 
 APPLICATION FUNCTION:
